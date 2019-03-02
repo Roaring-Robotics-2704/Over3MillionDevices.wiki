@@ -1,7 +1,7 @@
 ## Drive Train
 The drive train uses VictorSP motor controllers with PWM.
 ## Lift
-The lift uses VictorSPXs with CAN.
+The lift used VictorSPXs with CAN, but it was changed last minute to Talon.
 ## Elevator
 The elevator uses TalonSRXs with CAN.
 ## Claw
